@@ -1,0 +1,43 @@
+{
+  "name": "@sirmekus/uzor",
+  "version": "1.0.0",
+  "description": "Lightweight, type-safe route generator. Define routes in a config file and resolve them anywhere - with param interpolation, query-string support, and optional absolute URLs.",
+  "keywords": [
+    "router",
+    "routes",
+    "url",
+    "typescript",
+    "type-safe",
+    "params",
+    "query-string"
+  ],
+  "author": "sirmekus (aka Emmy Boy)",
+  "license": "MIT",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types":   "./dist/index.d.ts",
+      "import":  "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build":          "tsup",
+    "dev":            "tsup --watch",
+    "typecheck":      "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "devDependencies": {
+    "tsup":       "^8.4.0",
+    "typescript": "^5.7.0"
+  }
+}
